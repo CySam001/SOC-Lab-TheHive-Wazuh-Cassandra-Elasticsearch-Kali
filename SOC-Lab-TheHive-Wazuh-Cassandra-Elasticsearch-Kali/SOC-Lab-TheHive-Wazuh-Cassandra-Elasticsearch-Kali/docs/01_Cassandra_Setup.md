@@ -1,1 +1,0 @@
-# Cassandra Setup Documentation
